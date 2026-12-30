@@ -1,6 +1,6 @@
 # 에이전트 현황판
 
-**[내려받기: 2026-12-30 (zip, 41MB)](https://github.com/hgko1207/downloads/releases/download/agent-board-2026-12-30/agent-board-2026-12-30.zip)**
+**[내려받기: 2026-12-31 (zip, 41MB)](https://github.com/hgko1207/downloads/releases/download/agent-board-2026-12-31/agent-board-2026-12-31.zip)**
 
 ![집은 프로젝트, 로봇은 세션인 마을 화면. 오른쪽에서 권한 요청에 답한다](screen.png)
 
